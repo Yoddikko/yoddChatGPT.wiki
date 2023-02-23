@@ -1,5 +1,7 @@
 # YoddChatGPT Wiki!
 
+Yodd AI Chat (also called YoddChatGPT in the beginning) is a personal project and the idea came after watching [this](https://www.youtube.com/watch?v=bUDCW2NeO8Y&ab_channel=iOSAcademy) iOS Academy video.
+
 # How to use the app
 To use the app, an OpenAI API key must be generated and pasted within the app during onboarding or at any time in the app settings.
 
