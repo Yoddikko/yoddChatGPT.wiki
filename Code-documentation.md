@@ -61,4 +61,4 @@ class ThemeViewModel: ObservableObject {
 
 # Swiftlint
 
-To keep the code and consistent, I used theswiftlint tool with the Airbnb app's _swiftlint.yml_ setup file.
+To keep the code and consistent, I used theswiftlint tool with the Airbnb app's _swiftlint.yml_ setup file that can be found [here](https://github.com/airbnb/swift/blob/master/Sources/AirbnbSwiftFormatTool/swiftlint.yml).
