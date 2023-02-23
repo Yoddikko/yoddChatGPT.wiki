@@ -1,6 +1,8 @@
 The code is written in Swift 5 for iOS 15.0+ actually available for iPhone only but coming for iPad and Mac soon!
 The code was written by one person (me) . It is based on external libreries that manage the API calls to the different AI chat providers. 
 
+The app is done completely in **SwiftUI** and is better optimized for **iOS 16** having more improvements than other versions.
+
 # Model - View - View Model (MVVM design pattern)
 This project uses the MVVM design pattern. The logic is stored inside the view models classes. Every function has it's unique view model with it's own shared istance shared accross the whole project.
 
