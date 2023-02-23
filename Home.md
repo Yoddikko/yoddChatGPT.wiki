@@ -11,5 +11,3 @@ The key can be retrived [here](https://platform.openai.com/account/api-keys) aft
 <img width="348" alt="Screenshot 2023-02-03 alle 18 12 29" src="https://user-images.githubusercontent.com/92546954/216665121-58237e75-6948-4b73-84b0-1ca9ec687f87.png">
 
 Once the API key is entered, it will be possible to exchange messages with artificial intelligence.
-
-**NOTE: Unlike the web interface, the application does NOT remember the past conversation.**
