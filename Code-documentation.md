@@ -18,7 +18,7 @@ final class AIChatViewModel: ObservableObject {
 
 This is the view model that manages the interacions with the different AI libraries. The setup function is the initializer of the viewmodel and lets you take the token from the user defaults and create the different client instances.
 
-There are some other files in the folder of the **AI Viewmodels** that are extensions of **AIChatViewModel** class. Every extension is an implementation of a different external library like OpenAISwift or ChatGPTSwift.
+There are some other files in the folder of the **AI Viewmodels** that are extensions of AIChatViewModel class. Every extension is an implementation of a different external library like OpenAISwift or ChatGPTSwift.
 
 ### AudioPlayer
 
