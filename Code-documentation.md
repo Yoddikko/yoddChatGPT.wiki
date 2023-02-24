@@ -6,6 +6,8 @@ The app is done completely in **SwiftUI** and is better optimized for **iOS 16**
 # Model - View - View Model (MVVM design pattern)
 This project uses the MVVM design pattern. The logic is stored inside the view models classes. Every function has it's unique view model with it's own shared istance shared accross the whole project.
 
+![Group 1](https://user-images.githubusercontent.com/92546954/221155043-191e0359-b06f-4b32-9315-1b5b521faf30.png)
+
 ### AIChatViewModel
 
 ```Swift
